@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Rey\\source\\repos\\TestingAI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5CC7B6FC-0927-43DA-B6C9-EF032768F997}|TestingAI\\TestingAI.csproj|c:\\users\\rey\\source\\repos\\testingai\\testingai\\service\\llmservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CC7B6FC-0927-43DA-B6C9-EF032768F997}|TestingAI\\TestingAI.csproj|solutionrelative:testingai\\service\\llmservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CC7B6FC-0927-43DA-B6C9-EF032768F997}|TestingAI\\TestingAI.csproj|c:\\users\\rey\\source\\repos\\testingai\\testingai\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CC7B6FC-0927-43DA-B6C9-EF032768F997}|TestingAI\\TestingAI.csproj|solutionrelative:testingai\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CC7B6FC-0927-43DA-B6C9-EF032768F997}|TestingAI\\TestingAI.csproj|c:\\users\\rey\\source\\repos\\testingai\\testingai\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CC7B6FC-0927-43DA-B6C9-EF032768F997}|TestingAI\\TestingAI.csproj|solutionrelative:testingai\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 294,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LlmService.cs",
+              "DocumentMoniker": "C:\\Users\\Rey\\source\\repos\\TestingAI\\TestingAI\\Service\\LlmService.cs",
+              "RelativeDocumentMoniker": "TestingAI\\Service\\LlmService.cs",
+              "ToolTip": "C:\\Users\\Rey\\source\\repos\\TestingAI\\TestingAI\\Service\\LlmService.cs",
+              "RelativeToolTip": "TestingAI\\Service\\LlmService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T09:33:10.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Rey\\source\\repos\\TestingAI\\TestingAI\\Program.cs",
+              "RelativeDocumentMoniker": "TestingAI\\Program.cs",
+              "ToolTip": "C:\\Users\\Rey\\source\\repos\\TestingAI\\TestingAI\\Program.cs",
+              "RelativeToolTip": "TestingAI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T09:32:15.782Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 124,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChatController.cs",
+              "DocumentMoniker": "C:\\Users\\Rey\\source\\repos\\TestingAI\\TestingAI\\Controllers\\ChatController.cs",
+              "RelativeDocumentMoniker": "TestingAI\\Controllers\\ChatController.cs",
+              "ToolTip": "C:\\Users\\Rey\\source\\repos\\TestingAI\\TestingAI\\Controllers\\ChatController.cs",
+              "RelativeToolTip": "TestingAI\\Controllers\\ChatController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T09:36:01.608Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
